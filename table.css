@@ -1,0 +1,75 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    overflow: hidden;
+}
+
+td {
+
+    height: 30px;
+    width: 40px;
+    padding: 10px;
+    border: none;
+    text-align: center;
+
+}
+
+.col1 {
+    background-color: rgba(137, 43, 226, 0.683);
+}
+
+.col2 {
+    background-color: rgba(0, 98, 255, 0.739);
+}
+
+.col3 {
+    background-color: rgba(127, 255, 212, 0.842);
+}
+
+.col4 {
+    background-color: rgba(85, 107, 47, 0.714);
+}
+
+.col5 {
+    background-color: rgba(255, 217, 0, 0.258);
+}
+
+.col6 {
+    background-color: rgba(137, 43, 226, 0.619);
+
+}
+
+.col7 {
+    background-color: rgba(137, 43, 226, 0.619);
+}
+
+.col8 {
+    background-color: rgba(137, 43, 226, 0.619);
+}
+
+.col9 {
+
+    background-color: rgba(210, 105, 30, 0.312);
+}
+
+.col10 {
+    background-color: rgba(205, 134, 63, 0.628);
+}
+
+.col21 {
+    background-color: darksalmon
+}
+
+.col22 {
+    background-color: rgba(178, 34, 34, 0.707);
+
+}
+
+.col0 {
+    background-color: white;
+
+}
